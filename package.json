@@ -32,7 +32,7 @@
     "axios": "^1.13.2",
     "chokidar-cli": "^3.0.0",
     "clarityxo-ai": "^0.1.0",
-    "dotenv": "^16.6.1",
+    "dotenv": "^18.0.10",
     "mongodb": "^7.2.0",
     "predictstackjssdk": "^0.1.0",
     "swagger-jsdoc": "^6.2.8",
