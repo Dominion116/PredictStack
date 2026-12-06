@@ -55,7 +55,6 @@ transactions.json
 *.env
 .env.production
 dist/
-config.bat
 
 # Planning docs
 COMMIT_PLAN.md
